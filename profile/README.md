@@ -4,6 +4,10 @@
 
 AgentGuard es una librería de Python que se ubica entre un agente de IA y las herramientas que puede ejecutar. Antes de cada llamada decide si la permite (`ALLOW`), la bloquea (`BLOCK`) o la escala a aprobación humana (`HITL`), según el área y el nivel de quien usa el agente, la herramienta y sus argumentos. Resuelve el problema de que un agente con permisos amplios puede ejecutar acciones dañinas o no autorizadas, por un error del modelo o por manipulación externa (prompt injection), sobre todo cuando atiende a varias áreas de una organización sin distinguir qué le corresponde a cada una. Su diferenciador es el mínimo privilegio definido por área (no por roles genéricos), con aprobación humana para acciones irreversibles y registro de las decisiones. Se evalúa comparando el mismo agente de ANDIMARKET S.A.S. (empresa ficticia de comercio electrónico) sin AgentGuard (Config. A) y con AgentGuard (Config. B).
 
+
+https://github.com/user-attachments/assets/cde8ff9f-c0c6-4ed2-bf66-4afd66774686
+
+
 ---
 
 ## 👥 Autores — Equipo AgentGuard
